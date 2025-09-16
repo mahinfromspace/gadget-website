@@ -1,0 +1,118 @@
+.nav-bar img {
+    width: 60%
+}
+
+section {
+    margin-bottom: 0
+}
+
+.banner {
+    min-height: 80vh
+}
+
+.buy-now-btn {
+
+    display: flex;
+
+    justify-content: center;
+
+    background-color: black;
+
+    color: white;
+
+    border: none;
+
+    padding: 10px 15px;
+
+    border-radius: 10px;
+
+    font-size: 1em;
+
+    width: fit-content
+}
+
+.banner-text p {
+    font-size: 0.8em;
+    width: 60%
+}
+
+.buy-now-btn a {
+    text-decoration: none;
+    font-size: 0.8em;
+    color: white
+}
+
+.buy-now-text {
+    margin-top: 1%
+}
+
+@media screen and (max-width:768px) {
+
+    .banner {
+        margin-top: 10%
+    }
+
+    .buy-now-btn {
+        font-size: 0.8em;
+        padding: 10px 15px;
+
+    }
+
+    .buy-now-btn .buy-now-text {
+        margin-top: 6%;
+    }
+
+    .card-item img {
+        width: 60%;
+    }
+
+}
+
+.category {
+    background-color: #efefef;
+}
+
+.category-heading {
+    padding: 1em 0
+}
+
+.card-item {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    background-color: #ffff;
+    flex-wrap: wrap;
+    margin-bottom: 5%;
+    padding: 5px 10px;
+    border-radius: 10px;
+}
+
+.card-price {
+    align-self: center;
+    text-align: center;
+}
+
+.card-item img {
+    width: 75%;
+}
+
+.card-box {
+    background-color: #ffff;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    width: 95%;
+    padding: 15px 0;
+}
+
+.card-text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-top: 5%
+}
+
+.card-text p {
+    font-size: 0.8em;
+}
